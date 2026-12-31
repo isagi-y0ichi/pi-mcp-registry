@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "isagi.mcp-registry",
+	"version": "0.1.0",
+	"title": "MCP registry",
+	"description": "Every MCP server a session can use, in one pane: on or off, whether it runs, the calls the agents made to it, its tools, and its mcp.json entry read as configuration.",
+	"icon": "lan",
+	"requires": ["pi.harness", "pi.mcp", "pi.sessions", "pi.transcript"]
+}

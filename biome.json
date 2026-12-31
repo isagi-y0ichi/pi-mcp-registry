@@ -1,0 +1,12 @@
+{
+	"extends": ["@earendil-works/pi-roam/biome.plugin.json"],
+	"linter": {
+		"rules": {
+			"a11y": { "noLabelWithoutControl": "off" },
+			"complexity": { "noImportantStyles": "off" },
+			"correctness": { "useHookAtTopLevel": "off" },
+			"style": { "noDescendingSpecificity": "off" },
+			"suspicious": { "noTemplateCurlyInString": "off" }
+		}
+	}
+}
